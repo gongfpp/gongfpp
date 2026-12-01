@@ -96,25 +96,26 @@
 ## Open Source Contributions
 
 <!-- contributions:start -->
-截至 **2026-11-30（UTC+8）**，向 **8 个外部项目**提交的 **37 个 PR 已合并**，涉及浏览器采集、静态分析、AI 请求兼容、插件生命周期、编辑器与移动端界面；不含自己的仓库及插件目录收录与维护。
+截至 **2026-12-02（UTC+8）**，向 **8 个外部项目**提交的 **39 个 PR 已合并**，涉及浏览器采集、静态分析、AI 请求兼容、插件生命周期、编辑器与移动端界面；不含自己的仓库及插件目录收录与维护。
 
 | 项目 | 解决的问题与改进 | 已合并 PR |
 | --- | --- | --- |
-| [**REA**](https://github.com/morluto/rea) | 修复脚本快照、UTF-16 / WASM 引用与路由静态推断问题；保留 Markdown 表格的 Unicode 空白，改进 MCP / CLI 诊断与 CI 示例。 | [10 merged ↗](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
+| [**REA**](https://github.com/morluto/rea) | 修复脚本快照、UTF-16 / WASM 引用与路由静态推断问题；保留 Markdown 表格的 Unicode 空白，改进 MCP / CLI 诊断与 CI 示例。 | [11 merged ↗](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**DSH Market**](https://github.com/dsh-market/dsh-market) | 修复重复挂载与启动崩溃、安装与更新诊断误报、实例状态显示，以及主题吸顶着色；为热挂载补充宿主日志证据。 | [15 merged ↗](https://github.com/dsh-market/dsh-market/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**billion-context**](https://github.com/ranxianglei/billion-context) | 保留 Responses 客户端的消息角色，整体丢弃伪造的工具回显正文；补齐 WebSocket 逐帧发送前准备与过期连接身份检查。 | [3 merged ↗](https://github.com/ranxianglei/billion-context/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Remotion**](https://github.com/remotion-dev/remotion) | 为 Studio 图标菜单补充无障碍名称，修复低 `toneFrequency` 下的音频渲染崩溃，并通过依赖更新移除 Lambda 客户端内嵌的易受攻击 XML 解析器。 | [3 merged ↗](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Atlas**](https://github.com/tryatlas/atlas) | 让反馈面板的匿名开关更易识别，并向辅助技术提供稳定名称与开关状态。 | [1 merged ↗](https://github.com/tryatlas/atlas/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Dify**](https://github.com/langgenius/dify) | 用 Pydantic 适配器校验 Provider 配置缓存与 LLM 工具参数，减少手写解析与类型判断。 | [2 merged ↗](https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
-| [**DSH Remote**](https://github.com/liguobao/ds-harness-remote) | 修复 Android 客户端中 Markdown 列表压塌用户气泡、正文覆盖后续回复的排版问题。 | [2 merged ↗](https://github.com/liguobao/ds-harness-remote/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
+| [**DSH Remote**](https://github.com/liguobao/ds-harness-remote) | 修复 Android 客户端中 Markdown 列表压塌用户气泡、正文覆盖后续回复的排版问题。 | [3 merged ↗](https://github.com/liguobao/ds-harness-remote/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Trilium**](https://github.com/TriliumNext/Trilium) | 修复通过输入围栏新建代码块时把围栏留作第一行代码的问题。 | [1 merged ↗](https://github.com/TriliumNext/Trilium/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 
 <details>
-<summary>查看这 37 个 PR 的具体贡献</summary>
+<summary>查看这 39 个 PR 的具体贡献</summary>
 
-### [REA](https://github.com/morluto/rea) · 10 个已合并
+### [REA](https://github.com/morluto/rea) · 11 个已合并
 
 - [#8915](https://github.com/morluto/rea/pull/8915)：保留 Markdown 表格首尾的 Unicode 空白，避免不同键值被渲染成相同内容，并避免长文本处理的性能退化。
+- [#8663](https://github.com/morluto/rea/pull/8663)：fix(javascript): scope the missing-listener rule to proven Node emitters
 - [#6802](https://github.com/morluto/rea/pull/6802)：修复 WASM glue 中查询串或片段含行分隔符时的引用遗漏，并保留 UTF-16 坐标与候选关联。
 - [#6778](https://github.com/morluto/rea/pull/6778)：在共享解析器中将未证明运行时隔离的程序级 `var` 标记为未知，避免从可被全局对象改写的初始值推断出确定路由。
 - [#6496](https://github.com/morluto/rea/pull/6496)：补充可复用的静态分析 CI 示例，保留 JSON / 错误报告与原始退出码，并补回归测试。
@@ -164,8 +165,9 @@
 - [#44058](https://github.com/langgenius/dify/pull/44058)：用 Pydantic 适配器解析 LLM 工具参数，替代手写 `json.loads` 与类型判断。
 - [#44055](https://github.com/langgenius/dify/pull/44055)：用 Pydantic `TypeAdapter` 校验 Provider 配置缓存数据，减少手写解析与类型判断。
 
-### [DSH Remote](https://github.com/liguobao/ds-harness-remote) · 2 个已合并
+### [DSH Remote](https://github.com/liguobao/ds-harness-remote) · 3 个已合并
 
+- [#673](https://github.com/liguobao/ds-harness-remote/pull/673)：fix(plugin): read the Harness version from dsh-app-boot when the meta package is absent
 - [#629](https://github.com/liguobao/ds-harness-remote/pull/629)：fix(plugin): keep an owned storage root when a foreign directory owns the legacy name
 - [#554](https://github.com/liguobao/ds-harness-remote/pull/554)：修复用户气泡内 Markdown 列表列宽塌陷、正文压到后续回复的问题。
 
