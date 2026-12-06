@@ -1,14 +1,14 @@
 <div align="center">
   <img src="assets/projects/selected/profile-icon.png" width="64" height="64" alt="gongfpp 的猫咪头像">
   <h1>gongfpp</h1>
-  <p>独立开发者 · Web / Desktop / Android</p>
+  <p>独立开发者 · 软件、工具与游戏</p>
 </div>
 
 主要开发实用软件、AI 开发工具和独立游戏，也参与开源项目的修复与改进。
 
 **欢迎交流远程工作机会与项目合作**，方向包括 Web 应用、桌面工具和 AI 相关开发。
 
-[个人网站 ↗](https://gongfpp.github.io/)
+[个人网站 ↗](https://gongfpp.icu/)
 
 <p align="center">
   <img src="profile-stats.svg" width="100%" alt="动态统计卡：公开仓库 Stars、已合并的外部 PR（不含插件目录）、公开仓库数和关注者">
@@ -19,74 +19,78 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://gongfpp.github.io/interface-atlas-web/"><img src="assets/projects/selected/atlas.webp" width="100%" alt="界面图谱真实首页：搜索设计概念、探索风格与交互示例"></a>
-      <h3><a href="https://gongfpp.github.io/interface-atlas-web/">界面图谱 Interface Atlas</a></h3>
-      <p>从口语描述找到设计术语，亲手试交互，再把 Prompt 带进项目。</p>
-      <p><a href="https://gongfpp.github.io/interface-atlas-web/">在线体验 ↗</a> · <a href="https://github.com/gongfpp/interface-atlas">仓库</a></p>
+      <a href="https://github.com/gongfpp/Sonfolio"><img src="assets/projects/selected/sonfolio-card.png" width="100%" alt="声迹 Android 真实运行截图并排展示：首页时间线与本地语音识别设置"></a>
+      <h3><a href="https://github.com/gongfpp/Sonfolio">声迹 Sonfolio</a></h3>
+      <p>开会、聊事、随口想到的东西，录下来就自动变成能搜、能听、能回看的文字记录。</p>
+      <p><sub>Android 早期试用版 · 截图为真机界面。</sub></p>
+      <p><a href="https://github.com/gongfpp/Sonfolio">仓库与构建指南 ↗</a> · 早期试用</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gongfpp/NetBall"><img src="assets/projects/selected/netball-card.png" width="100%" alt="NetBall macOS 应用面板截图：最近 60 秒流量曲线和应用排行，速率为示例数据"></a>
+      <h3><a href="https://github.com/gongfpp/NetBall">NetBall</a></h3>
+      <p>菜单栏上一直看得见当前网速；开了代理，也能知道流量到底是哪个应用在用。</p>
+      <p><sub>图中速率为示例数据。</sub></p>
+      <p><a href="https://github.com/gongfpp/NetBall/releases/latest">下载与安装 ↗</a> · <a href="https://github.com/gongfpp/NetBall">仓库</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gongfpp/config-reviewer"><img src="assets/projects/selected/reviewer-card.png" width="100%" alt="配置评审台 Windows 已安装版真实运行截图：按模块展示两个文件的评审结论，使用虚构资料与本地模拟模型"></a>
+      <h3><a href="https://github.com/gongfpp/config-reviewer">配置评审台</a></h3>
+      <p>一堆配置和文档要逐项核对时，让它先扫一遍，把问题按模块列成能交付的结论。</p>
+      <p><sub>真实 Windows 界面，图中为虚构资料与模拟模型。</sub></p>
+      <p><a href="https://github.com/gongfpp/config-reviewer">仓库与部署指南 ↗</a> · <a href="https://github.com/gongfpp/config-reviewer-builds">Windows 构建</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gongfpp/mediagrab"><img src="assets/projects/selected/mediagrab-card.png" width="100%" alt="MediaGrab 真实扩展弹窗：下载此页视频、复制直链和下载方式设置，当前为检测中状态"></a>
+      <h3><a href="https://github.com/gongfpp/mediagrab">MediaGrab</a></h3>
+      <p>在任意视频页面点一下，视频就存到本地，不用再对着几十条 m3u8 猜哪条是正片。</p>
+      <p><a href="https://github.com/gongfpp/mediagrab">仓库与安装指南 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gongfpp/imagegen-skills"><img src="assets/projects/selected/imagegen.webp" width="100%" alt="图片生成 Skill 集的实际生图示例：网页视觉风格静态参考合集，不是可操作的软件界面"></a>
+      <h3><a href="https://github.com/gongfpp/imagegen-skills">图片生成 Skill 集</a></h3>
+      <p>想要「那种风格」却说不清楚时，这里有一组能直接用的生成指令和可对照的成品。</p>
+      <p><a href="https://github.com/gongfpp/imagegen-skills">浏览合集与领取 Prompt ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://atlas.gongfpp.icu/"><img src="assets/projects/selected/atlas.webp" width="100%" alt="界面图谱真实首页：搜索设计概念、探索风格与交互示例"></a>
+      <h3><a href="https://atlas.gongfpp.icu/">界面图谱 Interface Atlas</a></h3>
+      <p>说不清「那种感觉」的设计，在这里能找到它的名字、真实例子和能动手点的示例。</p>
+      <p><a href="https://atlas.gongfpp.icu/">在线体验 ↗</a> · <a href="https://github.com/gongfpp/interface-atlas">仓库</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://fx.gongfpp.icu/"><img src="assets/projects/selected/kurumi-card.png" width="100%" alt="久留美 FX 真实游戏界面：选择剧情或无限模式，以及交易 K 线类型"></a>
+      <h3><a href="https://fx.gongfpp.icu/">久留美 FX</a></h3>
+      <p>在 K 线、保证金和剧情之间做选择：这一单是回本，还是把下周的房租也押进去。</p>
+      <p><a href="https://fx.gongfpp.icu/">在线试玩 ↗</a> · <a href="https://github.com/gongfpp/kurumi-fx-pages">公开运行仓库</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://gongfpp.github.io/NovelFish/"><img src="assets/projects/selected/novelfish-card.png" width="100%" alt="小说摸鱼 NovelFish 真实界面：技术问答的深度思考区域展开本地小说"></a>
       <h3><a href="https://gongfpp.github.io/NovelFish/">小说摸鱼 NovelFish</a></h3>
-      <p>把小说藏进「深度思考」，支持 TXT / EPUB、阅读进度与老板键。非官方工具。</p>
+      <p>把小说藏进「深度思考」里：界面和 DeepSeek 网页版一模一样，收起后看不出区别。</p>
+      <p><sub>非官方工具。</sub></p>
       <p><a href="https://gongfpp.github.io/NovelFish/">在线体验 ↗</a> · <a href="https://github.com/gongfpp/NovelFish">仓库</a> · <a href="https://github.com/gongfpp/dsh-novel-fish">DSH 插件版</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://gongfpp.github.io/kurumi-fx-pages/"><img src="assets/projects/selected/kurumi-card.png" width="100%" alt="久留美外汇真实游戏界面：选择剧情或无限模式，以及交易 K 线类型"></a>
-      <h3><a href="https://gongfpp.github.io/kurumi-fx-pages/">久留美外汇</a></h3>
-      <p>在行情、交易与剧情里体验「今天也要回本」的外汇模拟游戏。</p>
-      <p><a href="https://gongfpp.github.io/kurumi-fx-pages/">在线试玩 ↗</a> · <a href="https://github.com/gongfpp/kurumi-fx-pages">公开运行仓库</a></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://gongfpp.github.io/chaoshi-2018/"><img src="assets/projects/selected/chaoshi-card.jpg" width="100%" alt="超时真实游戏开场画面：雨夜中的外卖骑手与游戏标题"></a>
-      <h3><a href="https://gongfpp.github.io/chaoshi-2018/">超时</a></h3>
-      <p>一个杭州外卖骑手的五年：长篇小说与可通关的 Ren’Py 视觉小说。</p>
+      <h3><a href="https://gongfpp.github.io/chaoshi-2018/">《超时》</a></h3>
+      <p>一个骑手在杭州跑了五年外卖，这本小说写他为什么总是在赶时间。</p>
+      <p><sub>长篇小说与可通关的 Ren’Py 视觉小说。</sub></p>
       <p><a href="https://gongfpp.github.io/chaoshi-2018/">在线试玩 ↗</a> · <a href="https://github.com/gongfpp/chaoshi-2018">仓库与小说</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://gongfpp.github.io/poor-map/"><img src="assets/projects/selected/poor-map-card.jpg" width="100%" alt="穷鬼地图真实运行界面：宁波道路底图、品牌筛选与同一组门店标记"></a>
       <h3><a href="https://gongfpp.github.io/poor-map/">穷鬼地图</a></h3>
-      <p>找附近的折扣门店、商超与水价线索；营业、价格和库存仍需核实。</p>
+      <p>打开地图，先看今天附近哪儿便宜：折扣门店、优惠活动，一屏就能比较。</p>
+      <p><sub>营业、价格和库存仍需核实。</sub></p>
       <p><a href="https://gongfpp.github.io/poor-map/">在线体验 ↗</a> · <a href="https://github.com/gongfpp/poor-map">仓库</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gongfpp/Sonfolio"><img src="assets/projects/selected/sonfolio-card.png" width="100%" alt="声迹 Android 真实运行截图并排展示：首页时间线与本地语音识别设置"></a>
-      <h3><a href="https://github.com/gongfpp/Sonfolio">声迹 Sonfolio</a></h3>
-      <p>本地优先的 Android 语音记录，把录音整理成可阅读、搜索和回听的对话时间线。</p>
-      <p><a href="https://github.com/gongfpp/Sonfolio">仓库与构建指南 ↗</a> · 早期试用</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gongfpp/NetBall"><img src="assets/projects/selected/netball-card.png" width="100%" alt="NetBall macOS 应用面板截图：最近 60 秒流量曲线和应用排行，速率为示例数据"></a>
-      <h3><a href="https://github.com/gongfpp/NetBall">NetBall</a></h3>
-      <p>macOS 菜单栏网速监控，支持应用流量排行、代理归属与可选悬浮球。</p>
-      <p><sub>图中速率为示例数据。</sub></p>
-      <p><a href="https://github.com/gongfpp/NetBall/releases/latest">下载与安装 ↗</a> · <a href="https://github.com/gongfpp/NetBall">仓库</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gongfpp/config-reviewer"><img src="assets/projects/selected/reviewer-card.png" width="100%" alt="配置评审台 Windows 已安装版真实运行截图：按模块展示两个文件的评审结论，使用虚构资料与本地模拟模型"></a>
-      <h3><a href="https://github.com/gongfpp/config-reviewer">配置评审台</a></h3>
-      <p>扫描 ZIP 或本地目录，按模块评审配置与发布资料，导出结构化结论。</p>
-      <p><sub>真实 Windows 界面，图中为虚构资料与模拟模型。</sub></p>
-      <p><a href="https://github.com/gongfpp/config-reviewer">仓库与部署指南 ↗</a> · <a href="https://github.com/gongfpp/config-reviewer-builds">Windows 构建</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gongfpp/mediagrab"><img src="assets/projects/selected/mediagrab-card.png" width="100%" alt="MediaGrab 真实扩展弹窗：下载此页视频、复制直链和下载方式设置，当前为检测中状态"></a>
-      <h3><a href="https://github.com/gongfpp/mediagrab">MediaGrab</a></h3>
-      <p>Chrome 扩展与本机服务：优先下载视频直链，必要时回落到 yt-dlp。</p>
-      <p><a href="https://github.com/gongfpp/mediagrab">仓库与安装指南 ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gongfpp/imagegen-skills"><img src="assets/projects/selected/imagegen.webp" width="100%" alt="图片生成 Skill 集的实际生图示例：网页视觉风格静态参考合集，不是可操作的软件界面"></a>
-      <h3><a href="https://github.com/gongfpp/imagegen-skills">图片生成 Skill 集</a></h3>
-      <p>前端风格、UI 组件与拟人插画的生图 Skill 和完整 Prompt，附实际生成示例。</p>
-      <p><a href="https://github.com/gongfpp/imagegen-skills">浏览合集与领取 Prompt ↗</a></p>
     </td>
   </tr>
 </table>
@@ -207,4 +211,4 @@
 
 ---
 
-<sub>统计卡与代码贡献表由 GitHub Actions 每日从公开 API 自动更新：外部 PR 数、项目与明细均排除自己的仓库及生态参与中列出的三个插件目录，统计卡日期使用 UTC，贡献表使用 UTC+8，数据可能有一天左右的刷新延迟；新合并的 PR 会自动进入明细，中文说明随后补充。预览图来自项目真实截图或实际生成示例，项目状态与功能范围以各仓库和在线页面为准；久留美的公开运行仓库不包含游戏源码，门店与优惠信息以地图页面核验说明为准。</sub>
+<sub>统计卡与代码贡献表由 GitHub Actions 每日从公开 API 自动更新：外部 PR 数、项目与明细均排除自己的仓库及生态参与中列出的三个插件目录，统计卡日期使用 UTC，贡献表使用 UTC+8，数据可能有一天左右的刷新延迟；新合并的 PR 会自动进入明细，中文说明随后补充。预览图来自项目真实截图或实际生成示例，项目状态与功能范围以各仓库和在线页面为准；穷鬼地图的门店与优惠信息以地图页面核验说明为准，久留美 FX 的公开运行仓库不包含游戏源码。</sub>
