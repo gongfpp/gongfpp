@@ -100,22 +100,22 @@
 ## Open Source Contributions
 
 <!-- contributions:start -->
-截至 **2026-12-07（UTC+8）**，向 **9 个外部项目**提交的 **42 个 PR 已合并**，涉及浏览器采集、静态分析、AI 请求兼容、插件生命周期与路由、编辑器与移动端界面；不含自己的仓库及插件目录收录与维护。
+截至 **2026-12-08（UTC+8）**，向 **9 个外部项目**提交的 **44 个 PR 已合并**，涉及浏览器采集、静态分析、AI 请求兼容、插件生命周期与路由、编辑器与移动端界面；不含自己的仓库及插件目录收录与维护。
 
 | 项目 | 解决的问题与改进 | 已合并 PR |
 | --- | --- | --- |
 | [**REA**](https://github.com/morluto/rea) | 修复脚本快照、UTF-16 / WASM 引用与路由静态推断问题；保留 Markdown 表格的 Unicode 空白，改进 MCP / CLI 诊断与 CI 示例。 | [11 merged ↗](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
-| [**DSH Market**](https://github.com/dsh-market/dsh-market) | 修复重复挂载与启动崩溃、安装与更新诊断误报、实例状态显示，以及主题吸顶着色；为热挂载补充宿主日志证据。 | [17 merged ↗](https://github.com/dsh-market/dsh-market/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
+| [**DSH Market**](https://github.com/dsh-market/dsh-market) | 修复重复挂载与启动崩溃、安装与更新诊断误报、实例状态显示，以及主题吸顶着色；为热挂载补充宿主日志证据。 | [18 merged ↗](https://github.com/dsh-market/dsh-market/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**billion-context**](https://github.com/ranxianglei/billion-context) | 保留 Responses 客户端的消息角色，整体丢弃伪造的工具回显正文；补齐 WebSocket 逐帧发送前准备与过期连接身份检查。 | [3 merged ↗](https://github.com/ranxianglei/billion-context/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Remotion**](https://github.com/remotion-dev/remotion) | 为 Studio 图标菜单补充无障碍名称，修复低 `toneFrequency` 下的音频渲染崩溃，并通过依赖更新移除 Lambda 客户端内嵌的易受攻击 XML 解析器。 | [3 merged ↗](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Atlas**](https://github.com/tryatlas/atlas) | 让反馈面板的匿名开关更易识别，并向辅助技术提供稳定名称与开关状态。 | [1 merged ↗](https://github.com/tryatlas/atlas/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Dify**](https://github.com/langgenius/dify) | 用 Pydantic 适配器校验 Provider 配置缓存与 LLM 工具参数，减少手写解析与类型判断。 | [2 merged ↗](https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
-| [**DSH Remote**](https://github.com/liguobao/ds-harness-remote) | 修复 Android 客户端中 Markdown 列表压塌用户气泡、正文覆盖后续回复的排版问题。 | [3 merged ↗](https://github.com/liguobao/ds-harness-remote/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
+| [**DSH Remote**](https://github.com/liguobao/ds-harness-remote) | 修复 Android 客户端中 Markdown 列表压塌用户气泡、正文覆盖后续回复的排版问题。 | [4 merged ↗](https://github.com/liguobao/ds-harness-remote/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Trilium**](https://github.com/TriliumNext/Trilium) | 修复通过输入围栏新建代码块时把围栏留作第一行代码的问题。 | [1 merged ↗](https://github.com/TriliumNext/Trilium/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**dsh-cost-meter**](https://github.com/Han-1413141/dsh-cost-meter) | 修复侧边栏紧凑样式下额度详情排版塌陷，让费用明细在窄栏里仍然可读。 | [1 merged ↗](https://github.com/Han-1413141/dsh-cost-meter/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 
 <details>
-<summary>查看这 42 个 PR 的具体贡献</summary>
+<summary>查看这 44 个 PR 的具体贡献</summary>
 
 ### [REA](https://github.com/morluto/rea) · 11 个已合并
 
@@ -131,8 +131,9 @@
 - [#4661](https://github.com/morluto/rea/pull/4661)：统一 MCP 与 CLI 的浏览器场景输入错误格式，并补充 MCP 回归测试。
 - [#2941](https://github.com/morluto/rea/pull/2941)：复用 JavaScript 语义分析中的稳定查找结果，减少重复计算并保持该样例的 IR 输出一致。
 
-### [DSH Market](https://github.com/dsh-market/dsh-market) · 17 个已合并
+### [DSH Market](https://github.com/dsh-market/dsh-market) · 18 个已合并
 
+- [#1368](https://github.com/dsh-market/dsh-market/pull/1368)：fix(installed): fold packages a bundle layer mounts out of the plugin list (#1367)
 - [#1365](https://github.com/dsh-market/dsh-market/pull/1365)：路由注册失败时一并回收更新检查定时器与持久化日志，已销毁的实例不再继续写日志。
 - [#1355](https://github.com/dsh-market/dsh-market/pull/1355)：插件启用失败后先读磁盘再判定缺失，避免把已经装好的插件误报为丢失。
 - [#1311](https://github.com/dsh-market/dsh-market/pull/1311)：注册失败时撤销已经挂到宿主上的残留路由，避免半注册状态影响后续操作。
@@ -172,8 +173,9 @@
 - [#44058](https://github.com/langgenius/dify/pull/44058)：用 Pydantic 适配器解析 LLM 工具参数，替代手写 `json.loads` 与类型判断。
 - [#44055](https://github.com/langgenius/dify/pull/44055)：用 Pydantic `TypeAdapter` 校验 Provider 配置缓存数据，减少手写解析与类型判断。
 
-### [DSH Remote](https://github.com/liguobao/ds-harness-remote) · 3 个已合并
+### [DSH Remote](https://github.com/liguobao/ds-harness-remote) · 4 个已合并
 
+- [#804](https://github.com/liguobao/ds-harness-remote/pull/804)：fix(harmony): 按服务端下发的 webrtcFallbackTimeoutMs 决定直连等待，无 TURN 时 3s 回落中继
 - [#673](https://github.com/liguobao/ds-harness-remote/pull/673)：元包缺失时改从 dsh-app-boot 读取 Harness 版本，版本检测不再直接失败。
 - [#629](https://github.com/liguobao/ds-harness-remote/pull/629)：旧目录名被其他项目占用时保留自己的存储根目录，避免数据写进别人的目录。
 - [#554](https://github.com/liguobao/ds-harness-remote/pull/554)：修复用户气泡内 Markdown 列表列宽塌陷、正文压到后续回复的问题。
