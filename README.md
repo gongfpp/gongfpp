@@ -8,7 +8,7 @@
 
 **欢迎交流远程工作机会与项目合作**，方向包括 Web 应用、桌面工具和 AI 相关开发。
 
-[个人网站 ↗](https://gongfpp.icu/)
+[个人网站 ↗](https://gongfpp.com/)
 
 <p align="center">
   <img src="profile-stats.svg" width="100%" alt="动态统计卡：公开仓库 Stars、已合并的外部 PR（不含插件目录）、公开仓库数和关注者">
