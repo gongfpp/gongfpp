@@ -100,12 +100,12 @@
 ## Open Source Contributions
 
 <!-- contributions:start -->
-截至 **2026-12-10（UTC+8）**，向 **9 个外部项目**提交的 **45 个 PR 已合并**，涉及浏览器采集、静态分析、AI 请求兼容、插件生命周期与路由、编辑器与移动端界面；不含自己的仓库及插件目录收录与维护。
+截至 **2026-12-11（UTC+8）**，向 **9 个外部项目**提交的 **46 个 PR 已合并**，涉及浏览器采集、静态分析、AI 请求兼容、插件生命周期与路由、编辑器与移动端界面；不含自己的仓库及插件目录收录与维护。
 
 | 项目 | 解决的问题与改进 | 已合并 PR |
 | --- | --- | --- |
 | [**REA**](https://github.com/morluto/rea) | 修复脚本快照、UTF-16 / WASM 引用与路由静态推断问题；保留 Markdown 表格的 Unicode 空白，改进 MCP / CLI 诊断与 CI 示例。 | [11 merged ↗](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
-| [**DSH Market**](https://github.com/dsh-market/dsh-market) | 修复重复挂载与启动崩溃、安装与更新诊断误报、实例状态显示，以及主题吸顶着色；为热挂载补充宿主日志证据。 | [19 merged ↗](https://github.com/dsh-market/dsh-market/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
+| [**DSH Market**](https://github.com/dsh-market/dsh-market) | 修复重复挂载与启动崩溃、安装与更新诊断误报、实例状态显示，以及主题吸顶着色；为热挂载补充宿主日志证据。 | [20 merged ↗](https://github.com/dsh-market/dsh-market/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**billion-context**](https://github.com/ranxianglei/billion-context) | 保留 Responses 客户端的消息角色，整体丢弃伪造的工具回显正文；补齐 WebSocket 逐帧发送前准备与过期连接身份检查。 | [3 merged ↗](https://github.com/ranxianglei/billion-context/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Remotion**](https://github.com/remotion-dev/remotion) | 为 Studio 图标菜单补充无障碍名称，修复低 `toneFrequency` 下的音频渲染崩溃，并通过依赖更新移除 Lambda 客户端内嵌的易受攻击 XML 解析器。 | [3 merged ↗](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Atlas**](https://github.com/tryatlas/atlas) | 让反馈面板的匿名开关更易识别，并向辅助技术提供稳定名称与开关状态。 | [1 merged ↗](https://github.com/tryatlas/atlas/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
@@ -115,7 +115,7 @@
 | [**dsh-cost-meter**](https://github.com/Han-1413141/dsh-cost-meter) | 修复侧边栏紧凑样式下额度详情排版塌陷，让费用明细在窄栏里仍然可读。 | [1 merged ↗](https://github.com/Han-1413141/dsh-cost-meter/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 
 <details>
-<summary>查看这 45 个 PR 的具体贡献</summary>
+<summary>查看这 46 个 PR 的具体贡献</summary>
 
 ### [REA](https://github.com/morluto/rea) · 11 个已合并
 
@@ -131,8 +131,9 @@
 - [#4661](https://github.com/morluto/rea/pull/4661)：统一 MCP 与 CLI 的浏览器场景输入错误格式，并补充 MCP 回归测试。
 - [#2941](https://github.com/morluto/rea/pull/2941)：复用 JavaScript 语义分析中的稳定查找结果，减少重复计算并保持该样例的 IR 输出一致。
 
-### [DSH Market](https://github.com/dsh-market/dsh-market) · 19 个已合并
+### [DSH Market](https://github.com/dsh-market/dsh-market) · 20 个已合并
 
+- [#1391](https://github.com/dsh-market/dsh-market/pull/1391)：fix(tasks): name the plugins a successful update dropped from dsh.profile.bundles (#1384)
 - [#1383](https://github.com/dsh-market/dsh-market/pull/1383)：fix(hot): read the key and the value of a patch row in the restart reason
 - [#1368](https://github.com/dsh-market/dsh-market/pull/1368)：fix(installed): fold packages a bundle layer mounts out of the plugin list (#1367)
 - [#1365](https://github.com/dsh-market/dsh-market/pull/1365)：路由注册失败时一并回收更新检查定时器与持久化日志，已销毁的实例不再继续写日志。
