@@ -35,11 +35,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/gongfpp/config-reviewer"><img src="assets/projects/selected/reviewer-card.png" width="100%" alt="配置评审台 Windows 已安装版真实运行截图：按模块展示两个文件的评审结论，使用虚构资料与本地模拟模型"></a>
-      <h3><a href="https://github.com/gongfpp/config-reviewer">配置评审台</a></h3>
-      <p>一堆配置和文档要逐项核对时，让它先扫一遍，把问题按模块列成能交付的结论。</p>
-      <p><sub>真实 Windows 界面，图中为虚构资料与模拟模型。</sub></p>
-      <p><a href="https://github.com/gongfpp/config-reviewer">仓库与部署指南 ↗</a> · <a href="https://github.com/gongfpp/config-reviewer-builds">Windows 构建</a></p>
+      <a href="https://github.com/gongfpp/tg-cache-lens"><img src="assets/projects/selected/tg-cache-lens-card.png" width="100%" alt="TG Cache Lens Windows 界面：视频缓存列表展示时长、缓存完整度、状态与大小，右侧预览演示视频并可导出"></a>
+      <h3><a href="https://github.com/gongfpp/tg-cache-lens">TG Cache Lens</a></h3>
+      <p>Telegram 在电脑上留下的视频缓存，不用登录也能预览、导出；只缓存了一半的，也能挑出能看的部分拼起来。</p>
+      <p><sub>真实 Windows 界面，图中为 FFmpeg 合成的演示视频，不含真实聊天内容；需另装 FFmpeg。</sub></p>
+      <p><a href="https://github.com/gongfpp/tg-cache-lens#readme">仓库与下载说明 ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/gongfpp/mediagrab"><img src="assets/projects/selected/mediagrab-card.png" width="100%" alt="MediaGrab 真实扩展弹窗：下载此页视频、复制直链和下载方式设置，当前为检测中状态"></a>

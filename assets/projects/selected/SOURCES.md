@@ -1,6 +1,6 @@
 # Selected Projects 图片来源
 
-核对日期：2026-11-11（UTC+8）。图片随个人主页仓库保存，避免依赖其他仓库的可变路径。
+核对日期：2026-12-23（UTC+8）。图片随个人主页仓库保存，避免依赖其他仓库的可变路径。
 
 | 本地图片 | 公开来源 | 内容与边界 |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | `poor-map-card.jpg` | https://github.com/gongfpp/poor-map/blob/main/docs/live-map-desktop.png | 真实高德地图与门店结果；参考中心为宁波，不使用设备定位，不证明营业、低价或库存。 |
 | `sonfolio-card.png` | https://github.com/gongfpp/Sonfolio/blob/main/docs/screenshots/home.png 和 https://github.com/gongfpp/Sonfolio/blob/main/docs/screenshots/settings-transcription.png | 两张真实 Android 运行截图并排排版，分别为首页与识别设置，不拼成同一界面。 |
 | `netball-card.png` | https://github.com/gongfpp/NetBall/blob/main/shots/app-panel.png | 应用面板截图，速率与应用流量为示例数据，不代表当前实时流量。 |
-| `reviewer-card.png` | https://github.com/gongfpp/config-reviewer/blob/main/docs/images/windows-review-results.png | Windows 已安装版真实运行截图，使用虚构文件与本地模拟模型，不证明真实内网模型的评审质量。 |
+| `tg-cache-lens-card.png` | https://github.com/gongfpp/tg-cache-lens/blob/main/assets/windows-inspector.png | Windows 新版真实界面：缓存视频列表、预览与导出；图中播放的是 FFmpeg 合成的演示视频，不含真实聊天内容。 |
 | `mediagrab-card.png` | https://github.com/gongfpp/mediagrab/blob/main/docs/screenshots/home.png | 扩展弹窗真实截图，处于检测中；不冒充下载成功或已连接状态。 |
 | `imagegen.webp` | https://gongfpp.github.io/assets/shots/imagegen-skills-1.webp | 实际生图输出合集，为静态设计参考，不是已实现的软件界面。 |
 
