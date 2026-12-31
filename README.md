@@ -100,23 +100,23 @@
 ## Open Source Contributions
 
 <!-- contributions:start -->
-截至 **2026-12-30（UTC+8）**，向 **10 个外部项目**提交的 **60 个 PR 已合并**，涉及浏览器采集、静态分析、AI 请求兼容、插件生命周期与路由、编辑器与移动端界面；不含自己的仓库及插件目录收录与维护。
+截至 **2026-12-31（UTC+8）**，向 **10 个外部项目**提交的 **62 个 PR 已合并**，涉及浏览器采集、静态分析、AI 请求兼容、插件生命周期与路由、编辑器与移动端界面；不含自己的仓库及插件目录收录与维护。
 
 | 项目 | 解决的问题与改进 | 已合并 PR |
 | --- | --- | --- |
 | [**REA**](https://github.com/morluto/rea) | 修复脚本快照、UTF-16 / WASM 引用与路由静态推断问题；保留 Markdown 表格的 Unicode 空白，改进 MCP / CLI 诊断与 CI 示例。 | [11 merged ↗](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
-| [**DSH Market**](https://github.com/dsh-market/dsh-market) | 修复重复挂载与启动崩溃、安装与更新诊断误报、实例状态显示，以及主题吸顶着色；为热挂载补充宿主日志证据。 | [30 merged ↗](https://github.com/dsh-market/dsh-market/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
+| [**DSH Market**](https://github.com/dsh-market/dsh-market) | 修复重复挂载与启动崩溃、安装与更新诊断误报、实例状态显示，以及主题吸顶着色；为热挂载补充宿主日志证据。 | [31 merged ↗](https://github.com/dsh-market/dsh-market/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**billion-context**](https://github.com/ranxianglei/billion-context) | 保留 Responses 客户端的消息角色，整体丢弃伪造的工具回显正文；补齐 WebSocket 逐帧发送前准备与过期连接身份检查。 | [3 merged ↗](https://github.com/ranxianglei/billion-context/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Remotion**](https://github.com/remotion-dev/remotion) | 为 Studio 图标菜单补充无障碍名称，修复低 `toneFrequency` 下的音频渲染崩溃，并通过依赖更新移除 Lambda 客户端内嵌的易受攻击 XML 解析器。 | [3 merged ↗](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Atlas**](https://github.com/tryatlas/atlas) | 让反馈面板的匿名开关更易识别，并向辅助技术提供稳定名称与开关状态。 | [1 merged ↗](https://github.com/tryatlas/atlas/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Dify**](https://github.com/langgenius/dify) | 用 Pydantic 适配器校验 Provider 配置缓存与 LLM 工具参数，减少手写解析与类型判断。 | [2 merged ↗](https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
-| [**DSH Remote**](https://github.com/liguobao/ds-harness-remote) | 修复 Android 客户端中 Markdown 列表压塌用户气泡、正文覆盖后续回复的排版问题。 | [7 merged ↗](https://github.com/liguobao/ds-harness-remote/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
+| [**DSH Remote**](https://github.com/liguobao/ds-harness-remote) | 修复 Android 客户端中 Markdown 列表压塌用户气泡、正文覆盖后续回复的排版问题。 | [8 merged ↗](https://github.com/liguobao/ds-harness-remote/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**Trilium**](https://github.com/TriliumNext/Trilium) | 修复通过输入围栏新建代码块时把围栏留作第一行代码的问题。 | [1 merged ↗](https://github.com/TriliumNext/Trilium/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**dsh-cost-meter**](https://github.com/Han-1413141/dsh-cost-meter) | 修复侧边栏紧凑样式下额度详情排版塌陷，让费用明细在窄栏里仍然可读。 | [1 merged ↗](https://github.com/Han-1413141/dsh-cost-meter/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 | [**opencode**](https://github.com/anomalyco/opencode) | — | [1 merged ↗](https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Agongfpp+is%3Amerged) |
 
 <details>
-<summary>查看这 60 个 PR 的具体贡献</summary>
+<summary>查看这 62 个 PR 的具体贡献</summary>
 
 ### [REA](https://github.com/morluto/rea) · 11 个已合并
 
@@ -132,8 +132,9 @@
 - [#4661](https://github.com/morluto/rea/pull/4661)：统一 MCP 与 CLI 的浏览器场景输入错误格式，并补充 MCP 回归测试。
 - [#2941](https://github.com/morluto/rea/pull/2941)：复用 JavaScript 语义分析中的稳定查找结果，减少重复计算并保持该样例的 IR 输出一致。
 
-### [DSH Market](https://github.com/dsh-market/dsh-market) · 30 个已合并
+### [DSH Market](https://github.com/dsh-market/dsh-market) · 31 个已合并
 
+- [#1533](https://github.com/dsh-market/dsh-market/pull/1533)：fix(updates): wait for a lost reply to retire before the next batch item (#1532)
 - [#1494](https://github.com/dsh-market/dsh-market/pull/1494)：fix(presets): restore the save controls and accept the Desktop community order (#1493)
 - [#1490](https://github.com/dsh-market/dsh-market/pull/1490)：fix(registry): keep the fetch failure cause code in catalog errors (#1489)
 - [#1479](https://github.com/dsh-market/dsh-market/pull/1479)：fix(client): hide the install command fold on the installed detail view
@@ -186,8 +187,9 @@
 - [#44058](https://github.com/langgenius/dify/pull/44058)：用 Pydantic 适配器解析 LLM 工具参数，替代手写 `json.loads` 与类型判断。
 - [#44055](https://github.com/langgenius/dify/pull/44055)：用 Pydantic `TypeAdapter` 校验 Provider 配置缓存数据，减少手写解析与类型判断。
 
-### [DSH Remote](https://github.com/liguobao/ds-harness-remote) · 7 个已合并
+### [DSH Remote](https://github.com/liguobao/ds-harness-remote) · 8 个已合并
 
+- [#1254](https://github.com/liguobao/ds-harness-remote/pull/1254)：fix(plugin): accept structured members[] when opening Hive rooms
 - [#1126](https://github.com/liguobao/ds-harness-remote/pull/1126)：fix(codex): list writer-locked and CLI/exec-lineage threads across remote clients
 - [#1075](https://github.com/liguobao/ds-harness-remote/pull/1075)：fix(plugin): keep Host status read-only
 - [#995](https://github.com/liguobao/ds-harness-remote/pull/995)：fix(webrtc): keep the Hyper-V external switch as a physical LAN uplink
